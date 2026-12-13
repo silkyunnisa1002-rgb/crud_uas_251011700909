@@ -1,0 +1,139 @@
+/* ==========================================================================
+   Arena Maroon - halaman login
+   ========================================================================== */
+
+.auth-shell {
+    display: grid;
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+    min-height: 100vh;
+}
+
+.auth-visual {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 2.5rem 3rem;
+    background: url('../../images/hero.jpg') center / cover no-repeat;
+    isolation: isolate;
+}
+
+.auth-visual::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: linear-gradient(160deg, rgba(12, 8, 9, 0.9), rgba(94, 18, 32, 0.82));
+}
+
+.auth-visual h2 {
+    max-width: 440px;
+    margin-bottom: 1rem;
+    font-size: clamp(2.6rem, 4vw, 3.8rem);
+    font-weight: 800;
+    text-transform: uppercase;
+    color: #fff;
+}
+
+.auth-visual p {
+    max-width: 420px;
+    color: #e3cdd1;
+}
+
+.auth-panel {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2.5rem 1.5rem;
+    background: var(--bg-0);
+}
+
+.auth-card {
+    width: 100%;
+    max-width: 420px;
+}
+
+.auth-card h1 {
+    margin-bottom: 0.4rem;
+    font-size: 2.6rem;
+    text-transform: uppercase;
+    color: #fff;
+}
+
+.auth-card .input-group-text {
+    border-right: 0;
+    border-radius: 10px 0 0 10px;
+}
+
+.auth-card .input-group .form-control {
+    border-left: 0;
+    border-radius: 0 10px 10px 0;
+}
+
+.auth-card .input-group .form-control:focus {
+    border-left: 0;
+}
+
+.auth-card .input-group.has-toggle .form-control {
+    border-radius: 0;
+    border-right: 0;
+}
+
+.toggle-password {
+    border: 1px solid var(--line);
+    border-left: 0;
+    border-radius: 0 10px 10px 0;
+    background: var(--bg-2);
+    color: var(--muted);
+}
+
+.toggle-password:hover {
+    color: #fff;
+    background: var(--bg-3);
+}
+
+.form-check-input {
+    background-color: var(--bg-3);
+    border-color: var(--line-strong);
+}
+
+.form-check-input:checked {
+    background-color: var(--maroon-hi);
+    border-color: var(--maroon-hi);
+}
+
+.form-check-input:focus {
+    border-color: var(--maroon-hi);
+    box-shadow: 0 0 0 0.2rem rgba(176, 42, 64, 0.25);
+}
+
+.demo-box {
+    margin-top: 1.6rem;
+    padding: 1rem 1.1rem;
+    border: 1px dashed var(--line-strong);
+    border-radius: 12px;
+    background: rgba(140, 29, 47, 0.1);
+    font-size: 0.86rem;
+}
+
+.demo-box strong {
+    color: #fff;
+}
+
+.demo-box code {
+    padding: 0.1rem 0.45rem;
+    border-radius: 6px;
+    background: var(--bg-3);
+    color: var(--rose);
+    font-size: 0.85rem;
+}
+
+@media (max-width: 991.98px) {
+    .auth-shell {
+        grid-template-columns: 1fr;
+    }
+
+    .auth-visual {
+        display: none;
+    }
+}
